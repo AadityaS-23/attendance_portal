@@ -82,7 +82,7 @@ JWT_SECRET=attendance_secret_123
 
 DB_NAME=attendance_db
 DB_USER=postgres
-DB_PASSWORD=your_postgres_password
+DB_PASSWORD=Meteor@9984
 DB_HOST=localhost
 
 Run Backend : 
